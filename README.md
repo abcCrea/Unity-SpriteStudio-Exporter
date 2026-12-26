@@ -46,8 +46,8 @@ These web-sized GIFs are sampled from the 30 FPS SS6 binary render at 15 FPS. Do
 
 | Run | Victory | Move back |
 | :---: | :---: | :---: |
-| ![Run](Documentation~/SuperPatchPreviews/04_move.gif) | ![Victory](Documentation~/SuperPatchPreviews/05_win.gif) | ![Move back](Documentation~/SuperPatchPreviews/07_move_back.gif) |
-| `04_move/04_move` | `05_win/05_win` | `07_move_back/07_move_back` |
+| ![Run](Documentation~/SuperPatchPreviews/04_move.gif) | ![Victory](Documentation~/SuperPatchPreviews/victory-preview.gif) | ![Move back](Documentation~/SuperPatchPreviews/07_move_back.gif) |
+| `04_move/04_move` | [`05_win/05_win`](https://github.com/abcCrea/SuperPatch_JumputiHeroes_CustomCharacter/blob/main/Previews/05_win.gif) | `07_move_back/07_move_back` |
 
 **Ultimate attack — Super Hajike Barrage** (`06_skill_lv1/06_skill_lv1`)
 
