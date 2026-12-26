@@ -29,6 +29,30 @@ Open **Tools > Animation > SpriteStudio Exporter**.
 
 The [Super Patch fan character package](https://github.com/abcCrea/SuperPatch_JumputiHeroes_CustomCharacter) includes seven exported animations, SS5 and SS6 binaries, and matching texture atlases. Download it separately, keep each `.ssbp` alongside its corresponding PNG, and open a binary from the **SSBP Preview** section. Select an animation and press Play. No character source assets or Ink Heroes Blitz project are needed.
 
+### Live Unity Editor demo
+
+The actual SpriteStudio Exporter window playing the Super Patch SS6 binary. The demo cycles through all seven animations and shows the animation selector, playback controls, current frame, zoom, speed, and loop settings.
+
+![Live Unity SpriteStudio Exporter SSBP preview demonstration](Documentation~/SsbpPreviewDemo.gif)
+
+### Super Patch animation gallery
+
+Each GIF was rendered frame by frame from the exported SS6 binary at 30 FPS. The animation files and GIFs are hosted in the [Super Patch character repository](https://github.com/abcCrea/SuperPatch_JumputiHeroes_CustomCharacter#animation-showcase).
+
+| Idle | Normal attack | Damage |
+| :---: | :---: | :---: |
+| ![Idle](https://raw.githubusercontent.com/abcCrea/SuperPatch_JumputiHeroes_CustomCharacter/main/Previews/01_wait.gif) | ![Normal attack](https://raw.githubusercontent.com/abcCrea/SuperPatch_JumputiHeroes_CustomCharacter/main/Previews/02_attack.gif) | ![Damage](https://raw.githubusercontent.com/abcCrea/SuperPatch_JumputiHeroes_CustomCharacter/main/Previews/03_damage.gif) |
+| `01_wait/01_wait` | `02_attack/02_attack` | `03_damage/03_damage` |
+
+| Run | Victory | Move back |
+| :---: | :---: | :---: |
+| ![Run](https://raw.githubusercontent.com/abcCrea/SuperPatch_JumputiHeroes_CustomCharacter/main/Previews/04_move.gif) | ![Victory](https://raw.githubusercontent.com/abcCrea/SuperPatch_JumputiHeroes_CustomCharacter/main/Previews/05_win.gif) | ![Move back](https://raw.githubusercontent.com/abcCrea/SuperPatch_JumputiHeroes_CustomCharacter/main/Previews/07_move_back.gif) |
+| `04_move/04_move` | `05_win/05_win` | `07_move_back/07_move_back` |
+
+**Ultimate attack — Super Hajike Barrage** (`06_skill_lv1/06_skill_lv1`)
+
+![Ultimate attack](https://raw.githubusercontent.com/abcCrea/SuperPatch_JumputiHeroes_CustomCharacter/main/Previews/06_skill_lv1.gif)
+
 ## Export a character
 
 1. Select a Unity 2D character prefab. The exporter detects clips from its Animator; choose the desired clips.
