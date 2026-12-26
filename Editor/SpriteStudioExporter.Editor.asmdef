@@ -1,0 +1,11 @@
+{
+    "name": "SpriteStudioExporter.Editor",
+    "rootNamespace": "SpriteStudioExporter",
+    "references": [
+        "Unity.2D.Animation.Runtime"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "autoReferenced": true
+}

@@ -1,0 +1,10 @@
+{
+  "name": "com.abccrea.sprite-studio-exporter",
+  "version": "0.1.0",
+  "displayName": "Unity SpriteStudio Exporter",
+  "description": "Export Unity 2D prefab animations to SpriteStudio editable projects and SS5/SS6 SSBP data, and preview SSBP files in the Unity Editor.",
+  "unity": "6000.3",
+  "dependencies": { "com.unity.2d.animation": "13.0.5" },
+  "author": { "name": "abcCrea", "url": "https://github.com/abcCrea" },
+  "keywords": ["2d", "animation", "spritestudio", "ssbp", "editor", "exporter"]
+}

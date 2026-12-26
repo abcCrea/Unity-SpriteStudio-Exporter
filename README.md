@@ -1,0 +1,65 @@
+# Unity SpriteStudio Exporter
+
+An editor-only Unity package for converting 2D character animations into editable SpriteStudio projects and `.ssbp` runtime data. It also independently previews SpriteStudio 5 and 6 SSBP animations using their exported PNG textures.
+
+## Features
+
+- Export Unity prefabs, sprites, SpriteSkin meshes, bones, animation clips, sorting, color and user-data events.
+- Bake frames or preserve compatible animation curves as direct keys.
+- Pack textures into one atlas, with adjustable resolution and character scale.
+- Generate editable `.sspj`, `.ssae` and `.ssce` projects; export SS5 (format 4) and SS6 (format 11) SSBP files and JSON animation metadata.
+- Preview existing SSBP files without a Unity character prefab, with play, pause, scrubbing, frame stepping, looping and zoom.
+- Validate the generated project and compare rendered Unity poses against the binary export.
+
+## Install
+
+Requires Unity 6000.3 and 2D Animation 13.0.5. This package was developed against Unity 6000.3.17f1. Other editor versions have not been verified.
+
+In Unity, open **Window > Package Management > Package Manager**, choose **+ > Install package from git URL**, and enter:
+
+```text
+https://github.com/abcCrea/Unity-SpriteStudio-Exporter.git
+```
+
+Alternatively, download or clone this repository and use **Install package from disk**, selecting its `package.json`. Unity resolves the 2D Animation dependency.
+
+Open **Tools > Animation > SpriteStudio Exporter**.
+
+## Try the SSBP preview
+
+The [Super Patch fan character package](https://github.com/abcCrea/SuperPatch_JumputiHeroes_CustomCharacter) includes seven exported animations, SS5 and SS6 binaries, and matching texture atlases. Download it separately, keep each `.ssbp` alongside its corresponding PNG, and open a binary from the **SSBP Preview** section. Select an animation and press Play. No character source assets or Ink Heroes Blitz project are needed.
+
+## Export a character
+
+1. Select a Unity 2D character prefab. The exporter detects clips from its Animator; choose the desired clips.
+2. Choose a name, sampling mode, frame rate, atlas settings and desired output version.
+3. Use **Generate SpriteStudio Project** for editable authoring files, or **Export SSBP** for runtime data.
+4. Review Diagnostics and resolve any errors. Output is written under `Exports/SpriteStudio/<name>/` by default. Re-exporting replaces generated project files; keep manual edits elsewhere.
+
+For SS6 binary conversion, install the official [Ss6Converter 2.3.1](https://github.com/SpriteStudio/SpriteStudio6-SDK/releases/tag/2.3.1) separately. Extract it into `Tools/SpriteStudio/` under your Unity project or set its executable path in the exporter. The converter is not bundled. SS5 conversion and the SSBP preview use the package's own implementations.
+
+A **SpriteStudio Export Preset** can rename animations, concatenate clips, override events by output frame and create one pack per animation. A single atlas supports resizing up to a 4096×4096 image; changing Pixels Per Unit adjusts the displayed character size independently of atlas resolution.
+
+The API entry points are `SpriteStudioExportPipeline.GenerateProject` and `SpriteStudioExportPipeline.ExportSsbp` for batch or scripted workflows.
+
+## Supported formats and limitations
+
+| Format | Support |
+|---|---|
+| SpriteStudio project | `.sspj` 2.00.01, `.ssae` 2.00.04, `.ssce` 2.00.00 |
+| SSBP 4 | SS5 export and preview, including tiled mesh approximation |
+| SSBP 11 | SS6 export via Ss6Converter 2.3.1 and preview |
+
+- SS5 uses tiled sprites to approximate mesh deformation. The default part budget is 398 and the player's limit is 511. Avoid motion blending between different tiled animations.
+- SS5 and SS6 atlases must remain paired with their corresponding binaries.
+- Preview supports mix, add, multiply and subtract modes; particle effects and placed animations in SS6 are reported as unsupported. SS5 placed animations are supported where the reference is available.
+- Sprite masks, custom shaders, runtime IK, Animator blend trees/layers, tiled/sliced sprites and arbitrary 3D rotations are outside the exporter's scope. Always test the result in the intended runtime.
+- The newer `ssconverter-cli` generates `.ssab`, which is a different format from `.ssbp`.
+
+## Tests
+
+Editor tests include conversion math, animation sampling, export validation and a generated legacy SSBP fixture. To run package tests when installed through Package Manager, add `com.abccrea.sprite-studio-exporter` to the project's manifest `testables` array and open the Unity Test Runner in Edit Mode. The SS6 conversion tests require the official converter.
+
+## Credits
+
+Created by [abcCrea](https://github.com/abcCrea). SpriteStudio and Unity are trademarks of their respective owners. This independent package is not affiliated with either vendor. The external SpriteStudio SDK and character assets are distributed separately.
