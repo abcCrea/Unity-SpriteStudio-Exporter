@@ -40,7 +40,7 @@ For SS6 binary conversion, install the official [Ss6Converter 2.3.1](https://git
 
 A **SpriteStudio Export Preset** can rename animations, concatenate clips, override events by output frame and create one pack per animation. A single atlas supports resizing up to a 4096×4096 image; changing Pixels Per Unit adjusts the displayed character size independently of atlas resolution.
 
-The API entry points are `SpriteStudioExportPipeline.GenerateProject` and `SpriteStudioExportPipeline.ExportSsbp` for batch or scripted workflows.
+The API entry points are `SpriteStudioExportPipeline.GenerateProject` for editable files and `SpriteStudioExportPipeline.Export` for SS5, SS6 or both according to the selected format. `ExportSsbp` is the SS6-specific convenience method.
 
 ## Supported formats and limitations
 
@@ -58,7 +58,7 @@ The API entry points are `SpriteStudioExportPipeline.GenerateProject` and `Sprit
 
 ## Tests
 
-Editor tests include conversion math, animation sampling, export validation and a generated legacy SSBP fixture. To run package tests when installed through Package Manager, add `com.abccrea.sprite-studio-exporter` to the project's manifest `testables` array and open the Unity Test Runner in Edit Mode. The SS6 conversion tests require the official converter.
+Editor tests include conversion math, animation sampling, export validation and a generated legacy SSBP fixture. To run package tests when installed through Package Manager, add `com.abccrea.sprite-studio-exporter` to the project's manifest `testables` array and open the Unity Test Runner in Edit Mode. The SS6 conversion tests require the official converter. The initial package was installed from its Git URL and compiled successfully in an empty Unity 6000.3.17f1 project. All 35 existing exporter Edit Mode tests passed in the development project.
 
 ## Credits
 
