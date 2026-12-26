@@ -37,21 +37,21 @@ The actual SpriteStudio Exporter window playing the Super Patch SS6 binary. The 
 
 ### Super Patch animation gallery
 
-Each GIF was rendered frame by frame from the exported SS6 binary at 30 FPS. The animation files and GIFs are hosted in the [Super Patch character repository](https://github.com/abcCrea/SuperPatch_JumputiHeroes_CustomCharacter#animation-showcase).
+These web-sized GIFs are sampled from the 30 FPS SS6 binary render at 15 FPS. Download the character binaries and full-resolution animation previews from the [Super Patch character repository](https://github.com/abcCrea/SuperPatch_JumputiHeroes_CustomCharacter#animation-showcase).
 
 | Idle | Normal attack | Damage |
 | :---: | :---: | :---: |
-| ![Idle](https://raw.githubusercontent.com/abcCrea/SuperPatch_JumputiHeroes_CustomCharacter/main/Previews/01_wait.gif) | ![Normal attack](https://raw.githubusercontent.com/abcCrea/SuperPatch_JumputiHeroes_CustomCharacter/main/Previews/02_attack.gif) | ![Damage](https://raw.githubusercontent.com/abcCrea/SuperPatch_JumputiHeroes_CustomCharacter/main/Previews/03_damage.gif) |
+| ![Idle](Documentation~/SuperPatchPreviews/01_wait.gif) | ![Normal attack](Documentation~/SuperPatchPreviews/02_attack.gif) | ![Damage](Documentation~/SuperPatchPreviews/03_damage.gif) |
 | `01_wait/01_wait` | `02_attack/02_attack` | `03_damage/03_damage` |
 
 | Run | Victory | Move back |
 | :---: | :---: | :---: |
-| ![Run](https://raw.githubusercontent.com/abcCrea/SuperPatch_JumputiHeroes_CustomCharacter/main/Previews/04_move.gif) | ![Victory](https://raw.githubusercontent.com/abcCrea/SuperPatch_JumputiHeroes_CustomCharacter/main/Previews/05_win.gif) | ![Move back](https://raw.githubusercontent.com/abcCrea/SuperPatch_JumputiHeroes_CustomCharacter/main/Previews/07_move_back.gif) |
+| ![Run](Documentation~/SuperPatchPreviews/04_move.gif) | ![Victory](Documentation~/SuperPatchPreviews/05_win.gif) | ![Move back](Documentation~/SuperPatchPreviews/07_move_back.gif) |
 | `04_move/04_move` | `05_win/05_win` | `07_move_back/07_move_back` |
 
 **Ultimate attack — Super Hajike Barrage** (`06_skill_lv1/06_skill_lv1`)
 
-![Ultimate attack](https://raw.githubusercontent.com/abcCrea/SuperPatch_JumputiHeroes_CustomCharacter/main/Previews/06_skill_lv1.gif)
+![Ultimate attack](Documentation~/SuperPatchPreviews/06_skill_lv1.gif)
 
 ## Export a character
 
